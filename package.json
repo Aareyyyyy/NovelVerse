@@ -1,0 +1,19 @@
+{
+  "name": "novel-reader-tracker",
+  "version": "1.0.0",
+  "description": "Novel Reader & Progress Tracker with multi-source web scrapers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["novel", "reader", "tracker", "webnovel", "scraper"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
